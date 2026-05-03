@@ -34,5 +34,7 @@ public class Npc {
     public String getNomeEstado() {
         return estado.getEstado();
     }
-
+    public NpcEstado getEstado() {
+        return estado;
+    }
 }
