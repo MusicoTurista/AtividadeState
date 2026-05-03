@@ -11,23 +11,23 @@ public class Npc {
         this.estado = estado;
     }
 
-    public boolean desocupar(Npc npc){
+    public boolean desocupar(){
         return estado.desocupar(this);
     }
 
-    public boolean procurar(Npc npc){
+    public boolean procurar(){
         return estado.procurar(this);
     }
 
-    public boolean atacar(Npc npc){
+    public boolean atacar(){
         return estado.atacar(this);
     }
 
-    public boolean fugir(Npc npc){
+    public boolean fugir(){
         return estado.fugir(this);
     }
 
-    public boolean morrer(Npc npc){
+    public boolean morrer(){
         return estado.morrer(this);
     }
 
